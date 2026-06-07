@@ -1,0 +1,5 @@
+{
+  "name": "CryptoVault",
+  "description": "End-to-end encrypted file storage system using AES-256-GCM with AI-powered Face Identity verification.",
+  "requestFramePermissions": ["camera"]
+}
